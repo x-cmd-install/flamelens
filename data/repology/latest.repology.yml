@@ -1,14 +1,30 @@
-- repo: nix_stable_26_05
+- repo: nix_stable_25_05
   srcname: flamelens
   visiblename: flamelens
-  version: 0.4.0
+  version: 0.3.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive flamegraph viewer in the terminal
   maintainers:
     - aaron@verdow.com
   licenses:
     - MIT
+- repo: alt_p11
+  srcname: flamelens
+  binnames:
+    - flamelens
+    - flamelens-debuginfo
+  visiblename: flamelens
+  version: 0.4.0
+  origversion: 0.4.0-alt1
+  status: newest
+  summary: Flamegraph viewer in the terminal
+  maintainers:
+    - sirius@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
 - repo: alpine_edge
   subrepo: testing
   srcname: flamelens
@@ -35,22 +51,6 @@
     - qaq@qaq.land
   licenses:
     - MIT
-- repo: alt_p11
-  srcname: flamelens
-  binnames:
-    - flamelens
-    - flamelens-debuginfo
-  visiblename: flamelens
-  version: 0.4.0
-  origversion: 0.4.0-alt1
-  status: newest
-  summary: Flamegraph viewer in the terminal
-  maintainers:
-    - sirius@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
 - repo: altsisyphus
   srcname: flamelens
   binnames:
@@ -130,7 +130,7 @@
   summary: Flamegraph viewer in the terminal
   licenses:
     - MIT
-- repo: nix_stable_25_05
+- repo: nix_stable_25_11
   srcname: flamelens
   visiblename: flamelens
   version: 0.3.1
@@ -141,12 +141,23 @@
     - aaron@verdow.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: flamelens
   visiblename: flamelens
-  version: 0.3.1
+  version: 0.4.0
   origversion: null
-  status: outdated
+  status: newest
+  summary: Interactive flamegraph viewer in the terminal
+  maintainers:
+    - aaron@verdow.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: flamelens
+  visiblename: flamelens
+  version: 0.4.0
+  origversion: null
+  status: newest
   summary: Interactive flamegraph viewer in the terminal
   maintainers:
     - aaron@verdow.com
@@ -161,17 +172,6 @@
   summary: Interactive flamegraph viewer in the terminal
   maintainers:
     - aaron@verdow.com
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: flamelens
-  binname: flamelens
-  visiblename: flamelens
-  version: 0.4.0
-  origversion: 0.4.0-2
-  status: newest
-  summary: Flamegraph viewer in the terminal
   licenses:
     - MIT
 - repo: scoop
