@@ -1,13 +1,34 @@
-- repo: vaur
-  srcname: flamelens-git
-  binname: flamelens-git
-  visiblename: flamelens-git
-  version: 0.1.0.r5.ge15be2f
-  origversion: 0.1.0.r5.ge15be2f-2
-  status: rolling
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: flamelens
+  binname: flamelens
+  visiblename: flamelens
+  version: 0.4.0
+  origversion: 0.4.0-2
+  status: newest
   summary: Flamegraph viewer in the terminal
-  maintainers:
-    - riveronvenus@aur
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: flamelens
+  binname: flamelens
+  visiblename: flamelens
+  version: 0.4.0
+  origversion: 0.4.0-2
+  status: newest
+  summary: Flamegraph viewer in the terminal
+  licenses:
+    - MIT
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: flamelens
+  binname: flamelens
+  visiblename: flamelens
+  version: 0.4.0
+  origversion: 0.4.0-2
+  status: newest
+  summary: Flamegraph viewer in the terminal
   licenses:
     - MIT
 - repo: alpine_edge
@@ -84,7 +105,7 @@
   binname: flamelens-git
   visiblename: flamelens-git
   version: 0.1.0.r5.ge15be2f
-  origversion: 0.1.0.r5.ge15be2f-2
+  origversion: 0.1.0.r5.ge15be2f-3
   status: rolling
   summary: Flamegraph viewer in the terminal
   maintainers:
@@ -98,39 +119,6 @@
   origversion: null
   status: newest
   summary: Flamegraph viewer in the terminal
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: flamelens
-  binname: flamelens
-  visiblename: flamelens
-  version: 0.4.0
-  origversion: 0.4.0-2
-  status: newest
-  summary: Flamegraph viewer in the terminal
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: flamelens
-  binname: flamelens
-  visiblename: flamelens
-  version: 0.4.0
-  origversion: 0.4.0-2
-  status: newest
-  summary: Flamegraph viewer in the terminal
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: flamelens
-  binname: flamelens
-  visiblename: flamelens
-  version: 0.4.0
-  origversion: 0.4.0-2
-  status: newest
-  summary: Flamegraph viewer in the terminal
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
   srcname: flamelens
   visiblename: flamelens
@@ -193,6 +181,18 @@
   version: 0.4.0
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: flamelens-git
+  binname: flamelens-git
+  visiblename: flamelens-git
+  version: 0.1.0.r5.ge15be2f
+  origversion: 0.1.0.r5.ge15be2f-3
+  status: rolling
+  summary: Flamegraph viewer in the terminal
+  maintainers:
+    - riveronvenus@aur
   licenses:
     - MIT
 - repo: void_x86_64
